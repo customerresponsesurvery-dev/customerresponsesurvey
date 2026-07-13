@@ -1,1 +1,0 @@
-function submitForm(){document.getElementById('msg').textContent='Demo submitted!';}
